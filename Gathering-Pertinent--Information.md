@@ -38,4 +38,29 @@ Later on in office they used special ID cards for employees so that they could t
 ![](https://howtomechatronics.com/wp-content/uploads/2017/11/Arduino-Vending-Machine-with-carrier-system.jpg)
 
 In the above vending machine there consists of Arduino Board which controls specific function that is accepting and validating the coin then process it and lets the customer to choose what can be bought through the entered money.Then it processes and give out the thing that the customer intern selected and gives the bill and change back to the customer.
-  
+
+The referred websites are as follows
+
+1.[Wiki](https://www.google.co.in/url?sa=t&rct=j&q=&esrc=s&source=web&cd=12&ved=2ahUKEwj6oumixL_kAhXFlOYKHcmODgkQFjALegQIABAB&url=https%3A%2F%2Fen.wikipedia.org%2Fwiki%2FVending_machine&usg=AOvVaw2hg3o66XRrHWbu6OOG1Dqb)
+
+2.[Encylopedia](https://www.google.co.in/url?sa=t&rct=j&q=&esrc=s&source=web&cd=25&ved=2ahUKEwiO4rKAxb_kAhVJ6XMBHQYqDW0QFjAYegQIABAB&url=https%3A%2F%2Fwww.encyclopedia.com%2Fscience-and-technology%2Ftechnology%2Ftechnology-terms-and-concepts%2Fvending-machine&usg=AOvVaw1B6yk2Ib7wWfLkZvBnaQ-z)
+
+3.[Makehow](https://www.google.co.in/url?sa=t&rct=j&q=&esrc=s&source=web&cd=19&ved=2ahUKEwi42IS3xb_kAhVRILcAHeEIBLYQFjASegQIABAB&url=http%3A%2F%2Fwww.madehow.com%2FVolume-7%2FVending-Machine.html&usg=AOvVaw0O6sbKqCeTbzPJ7jMFQRJ8)
+
+4.[Indiamart](https://www.google.co.in/url?sa=t&rct=j&q=&esrc=s&source=web&cd=20&ved=2ahUKEwi42IS3xb_kAhVRILcAHeEIBLYQFjATegQIBhAB&url=https%3A%2F%2Fdir.indiamart.com%2Fimpcat%2Fvending-machine-part.html&usg=AOvVaw0NucajAXJYVSjLsznaEf5q)
+
+5.[Electronicscom](https://www.google.co.in/aclk?sa=l&ai=DChcSEwiIk8yFxr_kAhVLHSsKHahqBvMYABAHGgJzZg&ae=1&sig=AOD64_1qKGAL4rSCUiku1qXfhhZ0uOTJug&ctype=5&q=&ved=0ahUKEwiryMaFxr_kAhXs7HMBHeWTBakQ9aACCEk&adurl=https://www.electronicscomp.com/arduino-mega-2560-r3-india%3Fgclid%3DEAIaIQobChMIiJPMhca_5AIVSx0rCh2oagbzEAQYAyABEgJnxPD_BwE)
+
+6.[Amazon](https://www.amazon.in/s/?ie=UTF8&keywords=arduino+uno+kits&index=aps&tag=googinhydr1-21&ref=pd_sl_8bjgv9bhrm_b&adgrpid=62714181281&hvpone=&hvptwo=&hvadid=294112574607&hvpos=1t2&hvnetw=g&hvrand=15841774228810837430&hvqmt=b&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=1007768&hvtargid=kwd-31148094439&hydadcr=26457_1776714&gclid=EAIaIQobChMIiJPMhca_5AIVSx0rCh2oagbzEAAYAiAAEgIkLfD_BwE)
+
+7.[Flipkart](https://www.google.co.in/url?sa=t&rct=j&q=&esrc=s&source=web&cd=14&ved=2ahUKEwiryMaFxr_kAhXs7HMBHeWTBakQFjANegQIABAB&url=https%3A%2F%2Fwww.flipkart.com%2Frobomart-arduino-mega-2560%2Fp%2Fitme2ryqrpxzuckx&usg=AOvVaw0USispMxqhEv6MLU45A5mn)
+
+8.[Youtube 1](https://www.google.co.in/url?sa=t&rct=j&q=&esrc=s&source=video&cd=2&ved=0ahUKEwicjfeqx7_kAhWc6XMBHUf4AT4QtwIILjAB&url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DWnZ6PYK2yyU&usg=AOvVaw0Y2cT-B-29X-b6QexxSz-f)
+
+9.[Youtube 2](https://www.google.co.in/url?sa=t&rct=j&q=&esrc=s&source=video&cd=14&ved=0ahUKEwjvzurzx7_kAhWFheYKHfyDCX44ChC3Agg4MAM&url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3D_fwZ8fVBdTY&usg=AOvVaw1plkwBHNHio4v19kQ-5o9M)
+
+10.[Quora](https://www.google.co.in/url?sa=t&rct=j&q=&esrc=s&source=web&cd=14&ved=2ahUKEwi42IS3xb_kAhVRILcAHeEIBLYQFjANegQICxAS&url=https%3A%2F%2Fwww.quora.com%2FHow-does-a-vending-machine-work&usg=AOvVaw0u1YviQDanW7eY-6h_ofvh)
+
+11.[Dictionary](https://www.google.co.in/url?sa=t&rct=j&q=&esrc=s&source=web&cd=23&ved=2ahUKEwj-pdG7yb_kAhXY73MBHT89Ao0QFjAWegQIBBAB&url=https%3A%2F%2Fwww.dictionary.com%2Fbrowse%2Fvending-machine&usg=AOvVaw3Ihz5fi1KGAUb6X7oekUfM)
+
+12.[Dictionary Cambridge](https://www.google.co.in/url?sa=t&rct=j&q=&esrc=s&source=web&cd=20&ved=2ahUKEwj-pdG7yb_kAhXY73MBHT89Ao0QFjATegQIABAB&url=https%3A%2F%2Fdictionary.cambridge.org%2Fdictionary%2Fenglish%2Fvending-machine&usg=AOvVaw1RS4MSD-ZcA6l8Dzk0ZveL)
