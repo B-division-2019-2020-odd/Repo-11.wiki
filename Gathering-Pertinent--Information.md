@@ -66,9 +66,12 @@ The referred websites are as follows
 12.[Dictionary Cambridge](https://www.google.co.in/url?sa=t&rct=j&q=&esrc=s&source=web&cd=20&ved=2ahUKEwj-pdG7yb_kAhXY73MBHT89Ao0QFjATegQIABAB&url=https%3A%2F%2Fdictionary.cambridge.org%2Fdictionary%2Fenglish%2Fvending-machine&usg=AOvVaw1RS4MSD-ZcA6l8Dzk0ZveL)
 
 ## What all components &sub-components do you feel are needed for your project?List out each component with details you have found out (details can include working principle, construction, interaction aspects).
-|SL.no|Components/parts used|Mechanism/principle identified|
-|-----|---------------------|------------------------------|
-|1|Arduino mega|Arduino is an open source micro controller which can be programmed to perform specific function|
-|2|DC motor|electrical machine which converts electrical energy into mechanical energy|
-|3|Servo motor|A servo motor is a actuator that allows for precise control of angular or linear position, velocity and acceleration|
-|4|
+|SL.no|Components/parts used|Mechanism/principle identified|Links|
+|-----|---------------------|------------------------------|-----|
+|1|Arduino Mega|Arduino is an open source micro controller which can be programmed to perform specific function|[https://www.google.co.in/url?sa=t&rct=j&q=&esrc=s&source=web&cd=12&ved=2ahUKEwikwrqQ38HkAhU8_XMBHVGqDYEQFjALegQIABAB&url=https%3A%2F%2Fstore.arduino.cc%2Fusa%2Fmega-2560-r3&usg=AOvVaw13FRAphH167BMc_iIJXHWI](Arduino)|
+|2|DC Motor|electrical machine which converts electrical energy into mechanical energy|[https://www.google.co.in/url?sa=t&rct=j&q=&esrc=s&source=web&cd=19&ved=2ahUKEwiG9dOt38HkAhUC73MBHZSDCJMQFjASegQIABAB&url=https%3A%2F%2Fen.wikipedia.org%2Fwiki%2FDC_motor&usg=AOvVaw1UlLOrPExIGofC3XaWWqSf](DC motor)|
+|3|Servo Motor|A servo motor is a actuator that allows for precise control of angular or linear position, velocity and acceleration|[https://www.google.co.in/url?sa=t&rct=j&q=&esrc=s&source=web&cd=20&ved=2ahUKEwj9wrDL38HkAhXA7nMBHUQcB1EQFjATegQIAhAB&url=https%3A%2F%2Fwww.elprocus.com%2Fservo-motor%2F&usg=AOvVaw0TK1fthmXz4NLHJg8XEUZE](Servo motor)|
+|4|Stepper Motors|Motors with a special arrangement of coils that allows you to turn a fraction of a degree by sending a pulses to the motor.|[https://www.google.co.in/url?sa=t&rct=j&q=&esrc=s&source=web&cd=19&ved=2ahUKEwiajIm94MHkAhUOcCsKHYJmD6QQFjASegQIARAB&url=https%3A%2F%2Flearn.adafruit.com%2Fall-about-stepper-motors&usg=AOvVaw01HiuJ1L8WC8vvHFsWS-Us](Stepper motor)|
+|5|Stepper Motor Driver ULN2003|To drive high current loads using digital logic circuits like Arduino|[https://www.google.co.in/url?sa=t&rct=j&q=&esrc=s&source=web&cd=3&ved=2ahUKEwiDvp-T4cHkAhVBWH0KHa1cBDgQFjACegQIDRAH&url=https%3A%2F%2Fwww.motioncontroltips.com%2Ffaq-what-are-stepper-drives-and-how-do-they-work%2F&usg=AOvVaw2g1c6MXQP68NBxzBaPk7zc](Stepper motor driver)|
+|6|Circuit Board|Base plate insulating material separated from the conductive copper coil surface layer.|[https://www.google.co.in/url?sa=t&rct=j&q=&esrc=s&source=web&cd=10&ved=2ahUKEwiD7oqA4sHkAhVWWisKHY8QDhoQFjAJegQIARAB&url=https%3A%2F%2Fwww.techopedia.com%2Fdefinition%2F6478%2Fcircuit-board&usg=AOvVaw1KG4CFfznR0Bd_akwuOZJi](Circuit boards)|
+|7|Coin Validator|Determines whether notes or coins are genuine or counterfeit that is inserted by the customer|[https://www.google.co.in/url?sa=t&rct=j&q=&esrc=s&source=web&cd=2&ved=2ahUKEwiX6oGy4sHkAhXRe30KHfn8AJsQFjABegQICxAE&url=https%3A%2F%2Fen.wikipedia.org%2Fwiki%2FCurrency_detector&usg=AOvVaw26V5J3rbjUGVN6H1I2OrFL](Coin validator)|
