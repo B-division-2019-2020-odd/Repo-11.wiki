@@ -64,3 +64,11 @@ The referred websites are as follows
 11.[Dictionary](https://www.google.co.in/url?sa=t&rct=j&q=&esrc=s&source=web&cd=23&ved=2ahUKEwj-pdG7yb_kAhXY73MBHT89Ao0QFjAWegQIBBAB&url=https%3A%2F%2Fwww.dictionary.com%2Fbrowse%2Fvending-machine&usg=AOvVaw3Ihz5fi1KGAUb6X7oekUfM)
 
 12.[Dictionary Cambridge](https://www.google.co.in/url?sa=t&rct=j&q=&esrc=s&source=web&cd=20&ved=2ahUKEwj-pdG7yb_kAhXY73MBHT89Ao0QFjATegQIABAB&url=https%3A%2F%2Fdictionary.cambridge.org%2Fdictionary%2Fenglish%2Fvending-machine&usg=AOvVaw1RS4MSD-ZcA6l8Dzk0ZveL)
+
+## What all components &sub-components do you feel are needed for your project?List out each component with details you have found out (details can include working principle, construction, interaction aspects).
+|SL.no|Components/parts used|Mechanism/principle identified|
+|-----|---------------------|------------------------------|
+|1|Arduino mega|Arduino is an open source micro controller which can be programmed to perform specific function|
+|2|DC motor|electrical machine which converts electrical energy into mechanical energy|
+|3|Servo motor|A servo motor is a actuator that allows for precise control of angular or linear position, velocity and acceleration|
+|4|
