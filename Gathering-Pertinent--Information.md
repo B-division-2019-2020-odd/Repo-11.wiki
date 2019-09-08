@@ -65,6 +65,8 @@ The referred websites are as follows
 
 12.[Dictionary Cambridge](https://www.google.co.in/url?sa=t&rct=j&q=&esrc=s&source=web&cd=20&ved=2ahUKEwj-pdG7yb_kAhXY73MBHT89Ao0QFjATegQIABAB&url=https%3A%2F%2Fdictionary.cambridge.org%2Fdictionary%2Fenglish%2Fvending-machine&usg=AOvVaw1RS4MSD-ZcA6l8Dzk0ZveL)
 
+13.[https://howtomechatronics.com/projects/diy-vending-machine-arduino-based-mechatronics-project/](Howtomechatronics)
+
 ## 4.What all components &sub-components do you feel are needed for your project?List out each component with details you have found out (details can include working principle, construction, interaction aspects).
 |SL.no|Components/parts used|Mechanism/principle identified|Links|
 |-----|---------------------|------------------------------|-----|
@@ -123,21 +125,21 @@ The reason behind choosing this vending machine is because it is fast, accurate,
 
 ### Local Market Places:-
 
-1.Eleckzone:Opp to KLE Technological University(BVB COLLEGE), Vidyanagar, Hubli
+1._Eleckzone_:Opp to KLE Technological University(BVB COLLEGE), Vidyanagar, Hubli
 
-2.Tweaklabs:Over exploration lab, KLE Technological University, Hubli
+2._Tweaklabs_:Over exploration lab, KLE Technological University, Hubli
 
-3.Sunil Electronics:Durgad Bail, Hubli
+3._Sunil Electronics_:Durgad Bail, Hubli
 
 ### Online Market Places:-
 
-1.**Amazon INDIA**
+1._Amazon INDIA_
 
-2.**Flipkart**
+2._Flipkart_
 
-3.**Banggood**
+3._Banggood_
 
-4.**Robokart**
+4._Robokart_
 
 ## 8.Calculate Cost Estimation
 
