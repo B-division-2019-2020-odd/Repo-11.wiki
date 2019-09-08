@@ -80,5 +80,14 @@ The referred websites are as follows
 As per the survey, the information collected are of the year 2018-19.
 
 ## 6.What direct solution are available for the need statements given for you? List all those solutions with images and brief description with proper citation.
-Arduino-Controlled Vending Machine
+### Arduino-Controlled Vending Machine
 ![](https://i.ytimg.com/vi/BHQBsswUeT0/maxresdefault.jpg)  
+
+The reason behind choosing this vending machine is because it is fast, accurate, simple, well designed, self-efficient, attractive and super-cool.This really helps is offices, college cantins and in public areas.
+
+### Materials Required:-
+1.Arduino Mega
+2.8mm Thick MDF Board
+3.3 mm Screws
+4.90 Degrees Angle Clamps
+5.
