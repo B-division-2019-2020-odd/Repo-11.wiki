@@ -86,8 +86,35 @@ As per the survey, the information collected are of the year 2018-19.
 The reason behind choosing this vending machine is because it is fast, accurate, simple, well designed, self-efficient, attractive and super-cool.This really helps is offices, college cantins and in public areas.
 
 ### Materials Required:-
+
 1.Arduino Mega
+
 2.8mm Thick MDF Board
+
 3.3 mm Screws
+
 4.90 Degrees Angle Clamps
-5.
+
+5.16mm Aluminium Tubes
+
+6.22mm Bearings
+
+7.360 Degree Continuous Rotation Servo Motor
+
+8.16×2 LCD Display
+
+9.IR Proximity Sensor
+
+10.Coin validator
+
+11.Button Switches
+
+12.12V, 2A Adaptor
+
+13.2*Stepper Motor NEMA 17
+
+14.DC-DC LM2596 Buck Converter to Step Down the 12V to 5V
+
+15.A4988 Drivers
+
+16.Micro Limit Switch
