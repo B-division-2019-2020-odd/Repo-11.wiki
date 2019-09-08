@@ -118,3 +118,32 @@ The reason behind choosing this vending machine is because it is fast, accurate,
 15.A4988 Drivers
 
 16.Micro Limit Switch
+
+## 7.Observe in local market, online market, and various labs of the college and in and around your locality to find out relevant hints and ideas which can be helpful for your project.List out at least 5 such observations, for each observation give a brief description with images.
+
+### Local Market Places:-
+
+1.Eleckzone:Opp to KLE Technological University(BVB COLLEGE), Vidyanagar, Hubli
+
+2.Tweaklabs:Over exploration lab, KLE Technological University, Hubli
+
+3.Sunil Electronics:Durgad Bail, Hubli
+
+### Online Market Places:-
+
+1.**Amazon INDIA**
+
+2.**Flipkart**
+
+3.**Banggood**
+
+4.**Robokart**
+
+## 8.Calculate Cost Estimation
+
+|SL.no|Parts|Price|
+|-----|-----|-----|
+|1|Arduino & USB|?|
+|2|Stepper Motor|?|
+|3|Servo Motor|?|
+|4|Motor Driver|?|
