@@ -65,7 +65,7 @@ The referred websites are as follows
 
 12.[Dictionary Cambridge](https://www.google.co.in/url?sa=t&rct=j&q=&esrc=s&source=web&cd=20&ved=2ahUKEwj-pdG7yb_kAhXY73MBHT89Ao0QFjATegQIABAB&url=https%3A%2F%2Fdictionary.cambridge.org%2Fdictionary%2Fenglish%2Fvending-machine&usg=AOvVaw1RS4MSD-ZcA6l8Dzk0ZveL)
 
-## What all components &sub-components do you feel are needed for your project?List out each component with details you have found out (details can include working principle, construction, interaction aspects).
+## 4.What all components &sub-components do you feel are needed for your project?List out each component with details you have found out (details can include working principle, construction, interaction aspects).
 |SL.no|Components/parts used|Mechanism/principle identified|Links|
 |-----|---------------------|------------------------------|-----|
 |1|Arduino Mega|Arduino is an open source micro controller which can be programmed to perform specific function|[https://www.google.co.in/url?sa=t&rct=j&q=&esrc=s&source=web&cd=12&ved=2ahUKEwikwrqQ38HkAhU8_XMBHVGqDYEQFjALegQIABAB&url=https%3A%2F%2Fstore.arduino.cc%2Fusa%2Fmega-2560-r3&usg=AOvVaw13FRAphH167BMc_iIJXHWI](Arduino)|
@@ -75,3 +75,10 @@ The referred websites are as follows
 |5|Stepper Motor Driver ULN2003|To drive high current loads using digital logic circuits like Arduino|[https://www.google.co.in/url?sa=t&rct=j&q=&esrc=s&source=web&cd=3&ved=2ahUKEwiDvp-T4cHkAhVBWH0KHa1cBDgQFjACegQIDRAH&url=https%3A%2F%2Fwww.motioncontroltips.com%2Ffaq-what-are-stepper-drives-and-how-do-they-work%2F&usg=AOvVaw2g1c6MXQP68NBxzBaPk7zc](https://www.google.co.in/url?sa=t&rct=j&q=&esrc=s&source=web&cd=3&ved=2ahUKEwiDvp-T4cHkAhVBWH0KHa1cBDgQFjACegQIDRAH&url=https%3A%2F%2Fwww.motioncontroltips.com%2Ffaq-what-are-stepper-drives-and-how-do-they-work%2F&usg=AOvVaw2g1c6MXQP68NBxzBaPk7zc)|
 |6|Circuit Board|Base plate insulating material separated from the conductive copper coil surface layer.|[https://www.google.co.in/url?sa=t&rct=j&q=&esrc=s&source=web&cd=10&ved=2ahUKEwiD7oqA4sHkAhVWWisKHY8QDhoQFjAJegQIARAB&url=https%3A%2F%2Fwww.techopedia.com%2Fdefinition%2F6478%2Fcircuit-board&usg=AOvVaw1KG4CFfznR0Bd_akwuOZJi](https://www.google.co.in/url?sa=t&rct=j&q=&esrc=s&source=web&cd=10&ved=2ahUKEwiD7oqA4sHkAhVWWisKHY8QDhoQFjAJegQIARAB&url=https%3A%2F%2Fwww.techopedia.com%2Fdefinition%2F6478%2Fcircuit-board&usg=AOvVaw1KG4CFfznR0Bd_akwuOZJi)|
 |7|Coin Validator|Determines whether notes or coins are genuine or counterfeit that is inserted by the customer|[https://www.google.co.in/url?sa=t&rct=j&q=&esrc=s&source=web&cd=2&ved=2ahUKEwiX6oGy4sHkAhXRe30KHfn8AJsQFjABegQICxAE&url=https%3A%2F%2Fen.wikipedia.org%2Fwiki%2FCurrency_detector&usg=AOvVaw26V5J3rbjUGVN6H1I2OrFL](https://www.google.co.in/url?sa=t&rct=j&q=&esrc=s&source=web&cd=2&ved=2ahUKEwiX6oGy4sHkAhXRe30KHfn8AJsQFjABegQICxAE&url=https%3A%2F%2Fen.wikipedia.org%2Fwiki%2FCurrency_detector&usg=AOvVaw26V5J3rbjUGVN6H1I2OrFL)|
+
+## 5.Make sure that the information you collect is recent enough.
+As per the survey, the information collected are of the year 2018-19.
+
+## 6.What direct solution are available for the need statements given for you? List all those solutions with images and brief description with proper citation.
+Arduino-Controlled Vending Machine
+![](https://i.ytimg.com/vi/BHQBsswUeT0/maxresdefault.jpg)  
