@@ -65,7 +65,7 @@ The referred websites are as follows
 
 12.[Dictionary Cambridge](https://www.google.co.in/url?sa=t&rct=j&q=&esrc=s&source=web&cd=20&ved=2ahUKEwj-pdG7yb_kAhXY73MBHT89Ao0QFjATegQIABAB&url=https%3A%2F%2Fdictionary.cambridge.org%2Fdictionary%2Fenglish%2Fvending-machine&usg=AOvVaw1RS4MSD-ZcA6l8Dzk0ZveL)
 
-13.[https://howtomechatronics.com/projects/diy-vending-machine-arduino-based-mechatronics-project/](Howtomechatronics)
+13.[Howtomechatronics](https://howtomechatronics.com/projects/diy-vending-machine-arduino-based-mechatronics-project/)
 
 ## 4.What all components &sub-components do you feel are needed for your project?List out each component with details you have found out (details can include working principle, construction, interaction aspects).
 |SL.no|Components/parts used|Mechanism/principle identified|Links|
