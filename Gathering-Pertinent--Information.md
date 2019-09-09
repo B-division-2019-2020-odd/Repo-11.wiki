@@ -95,31 +95,29 @@ The reason behind choosing this vending machine is because it is fast, accurate,
 
 3.3 mm Screws
 
-4.90 Degrees Angle Clamps
+4.16mm Aluminium Tubes
 
-5.16mm Aluminium Tubes
+5.22mm Bearings
 
-6.22mm Bearings
+6.360 Degree Continuous Rotation Servo Motor
 
-7.360 Degree Continuous Rotation Servo Motor
+7.16×2 LCD Display
 
-8.16×2 LCD Display
+8.IR Proximity Sensor
 
-9.IR Proximity Sensor
+9.Coin validator
 
-10.Coin validator
+10.Button Switches
 
-11.Button Switches
+11.12V, 2A Adaptor
 
-12.12V, 2A Adaptor
+12.2xStepper Motor NEMA 17
 
-13.2*Stepper Motor NEMA 17
+13.DC-DC LM2596 Buck Converter to Step Down the 12V to 5V
 
-14.DC-DC LM2596 Buck Converter to Step Down the 12V to 5V
+14.A4988 Drivers
 
-15.A4988 Drivers
-
-16.Micro Limit Switch
+15.Micro Limit Switch
 
 ## 7.Observe in local market, online market, and various labs of the college and in and around your locality to find out relevant hints and ideas which can be helpful for your project.List out at least 5 such observations, for each observation give a brief description with images.
 
@@ -145,7 +143,19 @@ The reason behind choosing this vending machine is because it is fast, accurate,
 
 |SL.no|Parts|Price|
 |-----|-----|-----|
-|1|Arduino & USB|?|
-|2|Stepper Motor|?|
-|3|Servo Motor|?|
-|4|Motor Driver|?|
+|1|Arduino & USB|920|
+|2|Stepper Motor|255|
+|3|Servo Motor|185|
+|4|Motor Driver|225|
+|5|8mm Thick MDF Board|270|
+|6|3 mm Screws|150|
+|7|16×2 LCD Display|105|
+|8|16mm Aluminium Tubes|180|
+|9|Button Switches|70|
+|10|IR Proximity Sensor|150|
+|11|Coin validator|950|
+|12|12V, 2A Adaptor|130|
+|13|Micro Limit Switch|110|
+|14|A4988 Drivers|176|
+|15|DC-DC LM2596 Buck Converter|120|
+|-|### Total|3996|
