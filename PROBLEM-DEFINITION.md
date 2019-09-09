@@ -24,7 +24,7 @@ CASE STUDY:
 |14|Duration of preparation of the machine?|6 months|C|
 |15|Indicating parameters?|Beep, light notifications|F|
 |16|Mode of energy supply?|Electricity through plug in|	C|
-|17|Type of mechanism?|F|
+|17|Type of mechanism?|Spiral mechanism|F|
 |18|Indoor or outdoor?|indoor|O|	
 |19|What should be the shape of the machine?|rectangular cube|C|	
 |20|What should be the capacity of storage of the machine?|0.5 kg|C|
@@ -117,7 +117,7 @@ Design a user friendly vending machine from light weighted raw materials ,for a 
 
 3.Height of the machine:5 ft 
 
-4.Machine should be portable
+4.Machine should be fixed
 
 5.Weight of the machine is less than 3 kg with minimum storage of 0.5 kg.
 
