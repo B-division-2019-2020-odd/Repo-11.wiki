@@ -11,7 +11,7 @@
 |1| How should your machine interact with the user?|It should interact using touchscreen.|C|
 |2| What other features you want to add?|It should be user friendly and eco friendly.|O|
 |3| What is the purpose of design? |To reduce manual work.| O|
-|4| Who is the user? what is the age-group of the user? |Customers|C|
+|4| Who is the user? what is the age-group of the user? |All aged Customers|C|
 |5| What should be the mode of operation? |Fully automatic |O|
 |6| What materials are to be used?|Materials used should be light weighted.|O|
 |7| What should be the durability of the machine? |It should function properly for at least one year. |C|
@@ -31,8 +31,6 @@
 
 
 ### Obtain the information through basic survey and customer interaction and arrive at the requirements.
-
-
 
 
 |Sl no.|Observations from Lit. survey|Requirements|
@@ -109,7 +107,7 @@ Design a user friendly vending machine from light weighted raw materials ,for a 
 
 1.Interaction through a display screen
 
-2.Age group of the user: adults 
+2.Age group of the user: All aged Customers
 
 3.Height of the machine:5 ft 
 
