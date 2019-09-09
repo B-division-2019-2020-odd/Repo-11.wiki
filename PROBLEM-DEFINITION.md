@@ -52,12 +52,12 @@
 Priority among various objectives is set through a technique called Pair-wise comparison chart (PCC)
 
 
-|Objectives|automatic|durability|Light weighted raw materials |User friendly|Total|
+|Objectives|automatic|Portability|Light weighted|User friendly|Total|
 |--|--|--|--|--|--|
-|automatic|***| 1|0|0|1|			
-|durability|0| ***|1|0|1|			
-|Light weighted raw materials|1	|0| ***|0|1|	
-|User friendly|1|1|1| ***	|3|
+|automatic|***|1|0|0|1|			
+|Portability|0|***|1|0|1|			
+|Light weighted|1|0|***|0|1|	
+|User friendly|1|1|1|***|3|
 
 
 
