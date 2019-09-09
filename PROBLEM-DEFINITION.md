@@ -19,7 +19,8 @@
 |9|What should be the weight of the machine?|8-10 kg|C|
 |10|Duration of preparation of the machine?|6 months|C|
 |11|How does the machine give output?|By Dispensing the products|F|
-|12|How does it cooperate|Its very User Friendly|O|	
+|12|How does it cooperate|Its User Friendly|O|	
+|13|How is money validated|It has a coin validator|F|
 
 (O-Objectives, C-Constraints, F-Functions) 
 
@@ -31,7 +32,7 @@
 |--|--|--|
 |1|Mode of operation and mobility|It should be fully automatic and portable|
 |2|Budget of the machine|Should not exceed 4000 Rs|
-|3|Heght of the machine|5 Feets|
+|3|Size of the machine|2.5x2x3 Feet|
 |4|Mode of energy supply|Electricity through plug in|
 |5|Weight of the machine|Total weight is 8-10 Kg|
 
@@ -64,17 +65,13 @@ Priority among various objectives is set through a technique called Pair-wise co
 
 ### Rank the objectives in order of decreasing value of the importance in the list is
 
-1.User friendly
+1.User Friendly
 
-2.Durability
+2.Automatic
 
-3.Automatic
+3.Light Weight
 
-4.Light weighted raw materials
-
-
-
-
+4.Portability
 
 
 
@@ -83,7 +80,7 @@ Priority among various objectives is set through a technique called Pair-wise co
 
 ### Problem definition version 1.1
 
-Design a user friendly vending machine from light weighted raw materials ,for a grocery store which is durable and its operation is completely automatic. 
+Design a user friendly vending machine from light weighted Components, for a grocery store which is portable and its operation is completely automatic.
 
 
 
@@ -95,27 +92,26 @@ Design a user friendly vending machine from light weighted raw materials ,for a 
 
 2.Size of the machine:2.5x2x3 ft 
 
-3.Weight of the machine is 8-10 Kg.
+3.Weight of the machine is 8-10 Kg
 
+4.Duration of preparation of machine
 
 
 ### Problem definition version 1.2
 
-The grocery store needs a vending machine whose weight is 8-10 Kg. The machine will be used by Customers. Also the machine should be of  height 5 ft and fixed.
-
+The grocery store needs a vending machine whose weight is 8-10 Kg. The machine will be used by Customers who are aged 12 above. Also the machine should be of 2.5x2x3 feet sized.
 
 
 ### 1.4 Identify the functions
-
 
 
 1.Indicating parameters
 
 2.Dispense goods
 
-3.Scanning cards 
+3.Scanning coins 
 
-4.Validating cards
+4.Validating coins
 
 
 
