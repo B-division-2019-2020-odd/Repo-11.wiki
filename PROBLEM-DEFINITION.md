@@ -1,4 +1,4 @@
-CASE STUDY:
+## CASE STUDY:
 
 1. Need statement: Vending machine
 2. Designers: 
@@ -32,7 +32,7 @@ CASE STUDY:
 (O-Objectives, F-Functions, C-Constraints) 
 
 
-Obtain the information through basic survey and customer interaction and arrive at the requirements.
+### Obtain the information through basic survey and customer interaction and arrive at the requirements.
 
 
 
@@ -49,7 +49,7 @@ Obtain the information through basic survey and customer interaction and arrive 
 
 
 
-1.1 Identify client’s objectives :-
+### 1.1 Identify client’s objectives :-
 
 
 
@@ -67,7 +67,7 @@ Obtain the information through basic survey and customer interaction and arrive 
 
 
 
-1.2 Prioritize the identified design objectives
+### 1.2 Prioritize the identified design objectives
 Priority among various objectives is set through a technique called Pair-wise comparison chart (PCC)
 
 
@@ -84,7 +84,7 @@ Priority among various objectives is set through a technique called Pair-wise co
 
 
 
-Rank the objectives in order of decreasing value of the importance in the list is
+### Rank the objectives in order of decreasing value of the importance in the list is
 
 1.User friendly
 
@@ -100,16 +100,17 @@ Rank the objectives in order of decreasing value of the importance in the list i
 
 
 
-Based on the information gathered through interaction with the client ,initial survey and completing phase 1.1 the problem definition is formulated  as follows
+### Based on the information gathered through interaction with the client ,initial survey and completing phase 1.1 the problem definition is formulated  as follows
 
 
- Problem definition version 1.1
+### Problem definition version 1.1
+
 Design a user friendly vending machine from light weighted raw materials ,for a grocery store which is durable and its operation is completely automatic. 
 
 
 
 
-1.3 Identify the constraints
+### 1.3 Identify the constraints
 
 1.Interaction through a display screen
 
@@ -126,12 +127,13 @@ Design a user friendly vending machine from light weighted raw materials ,for a 
 
 
 
-Problem definition version 1.2
+### Problem definition version 1.2
+
 The grocery store needs a vending machine whose weight does not exceeds 3 kg and has minimum storage of 0.5 kg. The machine will be used by adults. Also the machine should be of  height 5 ft and fixed.
 
 
 
-1.4 Identify the functions
+### 1.4 Identify the functions
 
 
 
@@ -147,8 +149,7 @@ The grocery store needs a vending machine whose weight does not exceeds 3 kg and
 
 
 
-Problem definition version 1.3
-
+### Problem definition version 1.3
 
 
 Design a user friendly vending machine from light weighted raw materials, for a grocery store which is durable and its operation is completely automatic. The weight of the machine should not exceed 3 kg and has minimum storage of 0.5 kg . The machine will be used by adults. Also the machine should be of height 5 ft and fixed. It should indicate parameters and dispense goods through scanning and validating id cards.
