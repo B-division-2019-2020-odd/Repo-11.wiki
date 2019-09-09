@@ -1,9 +1,9 @@
 ## CASE STUDY:
 
 1. Need statement: Vending machine
-2. Designers: 
-3. Clients: 
-4. Users: 
+2. Designers:Md.Mustafa, Raghavendra M, Chaitali, Rahul R M
+3. Clients:XYZ Grocery Store
+4. Users:Customers
 
 
 |Sl. no| Questions such as | Requirements| O/F/C|
@@ -153,7 +153,6 @@ The grocery store needs a vending machine whose weight does not exceeds 3 kg and
 
 
 Design a user friendly vending machine from light weighted raw materials, for a grocery store which is durable and its operation is completely automatic. The weight of the machine should not exceed 3 kg and has minimum storage of 0.5 kg . The machine will be used by adults. Also the machine should be of height 5 ft and fixed. It should indicate parameters and dispense goods through scanning and validating id cards.
-
 
 
 
