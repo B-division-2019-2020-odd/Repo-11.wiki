@@ -39,7 +39,7 @@ Later on in office they used special ID cards for employees so that they could t
 
 In the above vending machine there consists of Arduino Board which controls specific function that is accepting and validating the coin then process it and lets the customer to choose what can be bought through the entered money.Then it processes and give out the thing that the customer intern selected and gives the bill and change back to the customer.
 
-The referred websites are as follows
+### The referred websites are as follows
 
 1.[Wiki](https://www.google.co.in/url?sa=t&rct=j&q=&esrc=s&source=web&cd=12&ved=2ahUKEwj6oumixL_kAhXFlOYKHcmODgkQFjALegQIABAB&url=https%3A%2F%2Fen.wikipedia.org%2Fwiki%2FVending_machine&usg=AOvVaw2hg3o66XRrHWbu6OOG1Dqb)
 
