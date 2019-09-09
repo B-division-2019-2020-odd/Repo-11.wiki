@@ -8,24 +8,17 @@
 
 |Sl. no| Questions such as | Requirements| O/F/C|
 |--|--|--|--|
-|1| How should your machine interact with the user?|It should interact using touchscreen.|C|
-|2| What other features you want to add?|It should be user friendly and eco friendly.|O|
-|3| What is the purpose of design? |To reduce manual work.| O|
-|4| Who is the user? what is the age-group of the user? |All aged Customers|C|
-|5| What should be the mode of operation? |Fully automatic |O|
-|6| What materials are to be used?|Materials used should be light weighted.|O|
-|7| What should be the durability of the machine? |It should function properly for at least one year. |C|
-|8| What should be the height of the machine? |5 ft|C|
-|9|Should it be fixed or portable?|It should be fixed|C|
-|10| What else should be displayed on the screen?|Time, quantity,items name,last and next refill timings and employee id|C|
-|11|How should the machine validate the user?|By scanning the Cards|F|
-|12|What should be the weight of the machine?|8-10 kg|C|
-|13|Duration of preparation of the machine?|6 months|C|
-|14|Indicating parameters?|Beep, light notifications|F|
-|15|Mode of energy supply?|Electricity through plug in|	C|
-|16|How does the machine give output?|By Dispensing the products|F|
-|17|Is it Indoor or outdoor?|indoor|O|	
-|18|What should be the shape of the machine?|rectangular cube|C|	
+|1| How should your machine interact with the user?|It should interact using Screen.|F|
+|2| What is the purpose of design? |To reduce manual work.| O|
+|3| Who is the user? what is the age-group of the user? |Customers above 12 years|C|
+|4| What should be the mode of operation? |Fully automatic|O|
+|5| What materials are to be used?|Materials used should be light weighted.|O|
+|6| What is the sixe of the machine? |2.5x2x3 Feet|C|
+|7|Should it be fixed or portable?|It should be Portable|O|
+|8| What should be displayed on the screen?|Item name and Quantity|O|
+|9|What should be the weight of the machine?|8-10 kg|C|
+|10|Duration of preparation of the machine?|6 months|C|
+|11|How does the machine give output?|By Dispensing the products|F|	
 
 (O-Objectives, F-Functions, C-Constraints) 
 
@@ -141,5 +134,4 @@ The grocery store needs a vending machine whose weight is 8-10 Kg. The machine w
 
 
 Design a user friendly vending machine from light weighted raw materials, for a grocery store which is durable and its operation is completely automatic. The weight of the machine is 8-10 Kg.The machine will be used by Customers. Also the machine should be of height 5 ft and fixed. It should indicate parameters and dispense goods through scanning and validating cards.
-
 
