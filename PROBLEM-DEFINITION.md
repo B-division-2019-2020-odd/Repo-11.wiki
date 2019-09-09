@@ -18,9 +18,10 @@
 |8| What should be displayed on the screen?|Item name and Quantity|O|
 |9|What should be the weight of the machine?|8-10 kg|C|
 |10|Duration of preparation of the machine?|6 months|C|
-|11|How does the machine give output?|By Dispensing the products|F|	
+|11|How does the machine give output?|By Dispensing the products|F|
+|12|How does it cooperate|Its very User Friendly|O|	
 
-(O-Objectives, F-Functions, C-Constraints) 
+(O-Objectives, C-Constraints, F-Functions) 
 
 
 ### Obtain the information through basic survey and customer interaction and arrive at the requirements.
@@ -41,23 +42,14 @@
 
 |Sl No.|Objectives|
 |--|--|
-|1|Durability|
-|2|User friendly|
-|3|Raw materials used must be light weighted|
-|4|Mode of operation must be fully automatic|
-
-
-
-
-
-
+|1|Portability|
+|2|Automatic|
+|3|Light Weighted|
+|4|User Friendly|
 
 
 ### 1.2 Prioritize the identified design objectives
 Priority among various objectives is set through a technique called Pair-wise comparison chart (PCC)
-
-
-
 
 
 |Objectives|automatic|durability|Light weighted raw materials |User friendly|Total|
@@ -98,15 +90,12 @@ Design a user friendly vending machine from light weighted raw materials ,for a 
 
 ### 1.3 Identify the constraints
 
-1.Interaction through a display screen
 
-2.Age group of the user: All aged Customers
+1.Age group of the user:Customers Aged 12+
 
-3.Height of the machine:5 ft 
+2.Size of the machine:2.5x2x3 ft 
 
-4.Machine should be fixed
-
-5.Weight of the machine is 8-10 Kg.
+3.Weight of the machine is 8-10 Kg.
 
 
 
@@ -134,4 +123,3 @@ The grocery store needs a vending machine whose weight is 8-10 Kg. The machine w
 
 
 Design a user friendly vending machine from light weighted raw materials, for a grocery store which is durable and its operation is completely automatic. The weight of the machine is 8-10 Kg.The machine will be used by Customers. Also the machine should be of height 5 ft and fixed. It should indicate parameters and dispense goods through scanning and validating cards.
-
