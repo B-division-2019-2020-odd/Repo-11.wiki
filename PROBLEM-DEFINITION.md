@@ -16,7 +16,7 @@ CASE STUDY:
 |6| What should be the mode of operation? |Fully automatic |O|
 |7| What materials are to be used?|Materials used should be light weighted.|O|
 |8| What should be the durability of the machine? |It should function properly for at least one year. |C|
-|9| What should be the size of the machine? |5*6*7 feet|C|
+|9| What should be the height of the machine? |5 ft|C|
 |10|Should it be fixed or portable?|It should be fixed|C|
 |11| What else should be displayed on the screen?|Time, quantity,items name,last and next refill timings and employee id|C|
 |12|How should the machine validate the user?|By scanning the IDs |C|
@@ -115,7 +115,7 @@ Design a user friendly vending machine from light weighted raw materials ,for a 
 
 2.Age group of the user: adults 
 
-3.Size of the machine:5*6*7 ft 
+3.Height of the machine:5 ft 
 
 4.Machine should be portable
 
@@ -127,7 +127,7 @@ Design a user friendly vending machine from light weighted raw materials ,for a 
 
 
 Problem definition version 1.2
-The grocery store needs a vending machine whose weight does not exceeds 3 kg and has minimum storage of 0.5 kg. The machine will be used by adults. Also the machine should be 5*6*7 feet sized and fixed.
+The grocery store needs a vending machine whose weight does not exceeds 3 kg and has minimum storage of 0.5 kg. The machine will be used by adults. Also the machine should be of  height 5 ft and fixed.
 
 
 
@@ -151,7 +151,7 @@ Problem definition version 1.3
 
 
 
-Design a user friendly vending machine from light weighted raw materials, for a grocery store which is durable and its operation is completely automatic. The weight of the machine should not exceed 3 kg and has minimum storage of 0.5 kg . The machine will be used by adults. Also the machine should be 5*6*7 feet sized and fixed. It should indicate parameters and dispense goods through scanning and validating id cards.
+Design a user friendly vending machine from light weighted raw materials, for a grocery store which is durable and its operation is completely automatic. The weight of the machine should not exceed 3 kg and has minimum storage of 0.5 kg . The machine will be used by adults. Also the machine should be of height 5 ft and fixed. It should indicate parameters and dispense goods through scanning and validating id cards.
 
 
 
