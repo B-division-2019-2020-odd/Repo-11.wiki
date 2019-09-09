@@ -158,4 +158,4 @@ The reason behind choosing this vending machine is because it is fast, accurate,
 |13|Micro Limit Switch|110|
 |14|A4988 Drivers|176|
 |15|DC-DC LM2596 Buck Converter|120|
-|-|### Total|3996|
+||**Total**|3996|
