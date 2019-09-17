@@ -16,12 +16,8 @@ Design a user friendly vending machine from light weighted components, for groce
 
 ## List of Ffunctions
 
-1. Product code
-2. Coin detection
-3. coin verification
-4. Dispencing products
-5. If extra money, then giving Change
-6. Displaying the quantity and amount
+1. Inserting money 
+2. Displaying 
+3. Storage
 
 ## Function Tree
-
