@@ -1,6 +1,6 @@
 ## Problem Definition
 
-Design a user friendly vending machine from light weighted components, for grocery store which is portable and its operation is completely automatic. The weight of the machine is 8 to 10 KG. The machine will be used by the customers aged 12 years above. Also the machine should be of size 2.5x2x3 FT.It should indicate parameter and dispense goods through scanning and validating coins.
+Design a user friendly vending machine from light weighted components, for grocery store which is portable and its operation is completely automatic. The weight of the machine is 8 to 10 Kg. The machine will be used by the customers who are aged 12 years above. Also the machine should be of size 2.5x2x3 feet.It should interact through LCD display and dispense goods through scanning and validating coins.
 
 ## Inputs and Outputs of the System
 
@@ -16,9 +16,11 @@ Design a user friendly vending machine from light weighted components, for groce
 
 ## List of Functions
 
-1. User input
-2. Accept amount 
-3. Storage
+1. Entering of product code
+2. Interaction of machine with the user
+3. Payment of amount 
+4. Dispense the product
+5. Storage
 
 ## Function Tree
 
