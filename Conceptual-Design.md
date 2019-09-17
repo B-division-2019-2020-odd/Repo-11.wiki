@@ -30,9 +30,10 @@ Design a user friendly vending machine from light weighted components, for groce
 
 ## Morphological Chart
 
-|Function|Mean 1|Mean 2|Mean 3|
-|-|-|-|-|
-|User Input|Manual buttons|Coins|Product code|
-|Accepting amount|Coin accepting|Coin validating|Returning the change|
-|Storage|Preservation|Measuring|Dispensing|
+|Function|Mean 1|Mean 2|Mean 3|Mean 4|
+|-|-|-|-|-|
+|User Input|Manual buttons|Coins|Product code|LED light|
+|Accepting amount|Coin accepting|Coin validating|Returning the change|Buzzer|
+|Storage|Preservation|Measuring|Dispensing|Sound|
+
 
