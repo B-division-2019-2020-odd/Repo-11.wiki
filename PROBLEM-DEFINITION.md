@@ -118,4 +118,4 @@ The grocery store needs a vending machine whose weight is 8-10 Kg. The machine w
 ### Problem definition version 1.3
 
 
-Design a user friendly vending machine from light weighted components, for a grocery store which is portable and its operation is completely automatic. The weight of the machine is 8-10 Kg.The machine will be used by Customers wha are aged 12 above. Also the machine should be of Size 2.5x2x3 Feet. It should indicate parameters and dispense goods through scanning and validating coins.
+Design a user friendly vending machine of light weighted components, for a grocery store which is portable and its operation is completely automatic. The weight of the machine is 8-10 Kg.The machine will be used by customers who are aged 12 above. Also the machine should be of Size 2.5x2x3 Feet. It should indicate parameters and dispense goods through scanning and validating coins.
