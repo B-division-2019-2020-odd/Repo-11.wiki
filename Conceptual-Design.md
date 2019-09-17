@@ -19,6 +19,19 @@ Design a user friendly vending machine from light weighted components, for groce
 1. User input
 2. Accept amount 
 3. Storage
-4. Dispense product
 
 ## Function Tree
+
+## Function Tree
+
+
+## Glass Box Representation
+
+
+## Morphological Chart
+
+|Function|Mean 1|Mean 2|Mean 3|Mean 4|
+|-|-|-|-|
+|User Input|Manual buttons|Coins|Product code||
+|Accepting amount|Coin accepting|Coin validating|Returning the change||
+|Storage|
