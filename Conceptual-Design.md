@@ -13,3 +13,15 @@ Design a user friendly vending machine from light weighted components, for groce
 ## Black Box Representation 
 
 ![](https://github.com/B-division-2019-2020-odd/Repo-11/blob/master/IMG20190917224933.jpg?raw=true)
+
+## List of Ffunctions
+
+1. Product code
+2. Coin detection
+3. coin verification
+4. Dispencing products
+5. If extra money, then giving Change
+6. Displaying the quantity and amount
+
+## Function Tree
+
