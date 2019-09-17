@@ -34,4 +34,5 @@ Design a user friendly vending machine from light weighted components, for groce
 |-|-|-|-|
 |User Input|Manual buttons|Coins|Product code|
 |Accepting amount|Coin accepting|Coin validating|Returning the change|
-|Storage||||
+|Storage|Preservation|Measuring|Dispensing|
+
