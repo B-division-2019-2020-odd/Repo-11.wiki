@@ -14,10 +14,11 @@ Design a user friendly vending machine from light weighted components, for groce
 
 ![](https://github.com/B-division-2019-2020-odd/Repo-11/blob/master/IMG20190917224933.jpg?raw=true)
 
-## List of Ffunctions
+## List of Functions
 
-1. Inserting money 
-2. Displaying 
+1. User input
+2. Accept amount 
 3. Storage
+4. Dispense product
 
 ## Function Tree
