@@ -8,7 +8,7 @@
 
 |Sl. no| Questions such as | Requirements| O/F/C|
 |--|--|--|--|
-|1| How should your machine interact with the user?|It should interact using Screen.|F|
+|1| How should your machine interact with the user?|It should interact using LCD display.|F|
 |2| What is the purpose of design? |To reduce manual work.| O|
 |3| Who is the user? what is the age-group of the user? |Customers above 12 years|C|
 |4| What should be the mode of operation? |Fully automatic|O|
@@ -20,7 +20,7 @@
 |10|Duration of preparation of the machine?|6 months|C|
 |11|How does the machine give output?|By Dispensing the products|F|
 |12|How does it cooperate|Its User Friendly|O|	
-|13|How is money validated|It has a coin validator|F|
+|13|What is mode of payment?|Scanning and validating coins through coin validator|F|
 
 (O-Objectives, C-Constraints, F-Functions) 
 
@@ -105,7 +105,7 @@ The grocery store needs a vending machine whose weight is 8-10 Kg. The machine w
 ### 1.4 Identify the functions
 
 
-1.Indicating parameters
+1.Interaction through LCD DISPLAY
 
 2.Dispense goods
 
@@ -118,4 +118,4 @@ The grocery store needs a vending machine whose weight is 8-10 Kg. The machine w
 ### Problem definition version 1.3
 
 
-Design a user friendly vending machine of light weighted components, for a grocery store which is portable and its operation is completely automatic. The weight of the machine is 8-10 Kg.The machine will be used by customers who are aged 12 above. Also the machine should be of Size 2.5x2x3 Feet. It should indicate parameters and dispense goods through scanning and validating coins.
+Design a user friendly vending machine of light weighted components, for a grocery store which is portable and its operation is completely automatic. The weight of the machine is 8-10 Kg.The machine will be used by customers who are aged 12 above. Also the machine should be of Size 2.5x2x3 Feet. It should interact through LCD display and dispense goods through scanning and validating coins.
