@@ -12,15 +12,13 @@ Design a user friendly vending machine from light weighted components, for groce
 
 ## Black Box Representation 
 
-![](https://github.com/B-division-2019-2020-odd/Repo-11/blob/master/IMG20190917224933.jpg?raw=true)
+
 
 ## List of Functions
 
 1. User input
 2. Accept amount 
 3. Storage
-
-## Function Tree
 
 ## Function Tree
 
