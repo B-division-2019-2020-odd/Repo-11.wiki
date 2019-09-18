@@ -24,7 +24,7 @@ Design a user friendly vending machine from light weighted components, for groce
 
 ## Function Tree
 
-
+![](https://github.com/B-division-2019-2020-odd/Repo-11/blob/master/FUNCTION%20TREE.png)
 ## Glass Box Representation
 
 
