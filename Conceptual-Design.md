@@ -38,3 +38,18 @@ Design a user friendly vending machine from light weighted components, for groce
 |Dispense the product|Conveyer belt|Rack and pinison|Gravity|Worm gears|
 |Storage|Stack|Coil|Funnels||
 
+## Concept Design
+
+### Design Idea 1
+
+
+### Design Idea 2
+
+
+### Design Idea 3
+
+
+### Design Idea 4
+
+
+
