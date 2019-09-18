@@ -26,7 +26,7 @@ Design a user friendly vending machine from light weighted components, for groce
 
 ![](https://github.com/B-division-2019-2020-odd/Repo-11/blob/master/FUNCTION%20TREE.png)
 ## Glass Box Representation
-
+![](https://github.com/B-division-2019-2020-odd/Repo-11/blob/master/Screenshot%20(36).png)
 
 ## Morphological Chart
 
@@ -37,19 +37,4 @@ Design a user friendly vending machine from light weighted components, for groce
 |Payment of the amount|Inserting coins|Inserting card|Token||
 |Dispense the product|Conveyer belt|Rack and pinison|Gravity|Worm gears|
 |Storage|Stack|Coil|Funnels||
-
-## Concept Design
-
-### Design Idea 1
-
-
-### Design Idea 2
-
-
-### Design Idea 3
-
-
-### Design Idea 4
-
-
 
