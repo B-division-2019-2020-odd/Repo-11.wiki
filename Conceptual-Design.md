@@ -35,7 +35,7 @@ Design a user friendly vending machine from light weighted components, for groce
 |Function|Mean 1|Mean 2|Mean 3|Mean 4|
 |-|-|-|-|-|
 |Entering code of the product|Manual buttons|Touch pad|Number pad||
-|Interaction of the machine |LED Display|LCD Display|NO display|Voice commands|
+|Interaction of the machine |LED Lights|LCD Display|NO display|Voice commands|
 |Payment of the amount|Inserting coins|Inserting card|Token||
 |Dispense the product|Conveyer belt|Rack and pinison|Gravity|Worm gears|
 |Storage|Stack|Coil|Funnels||
