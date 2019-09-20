@@ -44,21 +44,19 @@ Design a user friendly vending machine from light weighted components, for groce
 
 ### Design Idea 1
 
-![](https://github.com/B-division-2019-2020-odd/Repo-11/blob/master/20190918_101815.jpg?raw=true)
+![](https://github.com/B-division-2019-2020-odd/Repo-11/blob/master/IMG_20190919_173113.JPG?raw=true)
 
 ### Design Idea 2
 
-![](https://github.com/B-division-2019-2020-odd/Repo-11/blob/master/20190918_101839.jpg?raw=true)
+![](![](https://github.com/B-division-2019-2020-odd/Repo-11/blob/master/IMG_20190920_120452.jpg?raw=true)
 
 ### Design Idea 3
 
-![](https://github.com/B-division-2019-2020-odd/Repo-11/blob/master/20190918_101909.jpg?raw=true)
+![](https://github.com/B-division-2019-2020-odd/Repo-11/blob/master/IMG_20190919_172951.JPG?raw=true)
 
 ### Design Idea 4
 
-![](https://github.com/B-division-2019-2020-odd/Repo-11/blob/master/20190918_101647.jpg?raw=true)
-
-
+![](https://github.com/B-division-2019-2020-odd/Repo-11/blob/master/IMG_20190919_173010.JPG?raw=true)
 
 
 
