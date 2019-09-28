@@ -16,3 +16,16 @@
 |Portability||
 
 ## 2.PUGH chart
+|Objectives|Design Idea 1|Design Idea 2|Design Idea 3|Design Idea 4|
+|--|--|--|--|--|
+|User Friendly|||||
+|Automatic|||||
+|Light Weighted|||||
+|Portability|||||
+|+Score|||||
+|-Score|||||
+|Total|||||
+
+The Best Concept selected is Design Idea  .
+
+## 3.Justifications
