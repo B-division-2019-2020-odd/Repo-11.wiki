@@ -28,7 +28,7 @@ Design a user friendly vending machine from light weighted components, for groce
 
 ## Glass Box Representation
 
-
+![](https://github.com/B-division-2019-2020-odd/Repo-11/blob/master/Glass%20box.png)
 
 ## Morphological Chart
 
