@@ -29,3 +29,24 @@
 The Best Concept selected is Design Idea  .
 
 ## 3.Justifications
+
+|Design Idea No.|Objective|Score Given|Justification|
+|-|-|-|-|
+|1|User Friendly|||
+||Automatic|||
+||Light in weight|||
+||Portability|||
+|2|User Friendly|||
+||Automatic|||
+||Light in weight|||
+||Portability|||
+|3|User Friendly|||
+||Automatic|||
+||Light in weight|||
+||Portability|||
+|4|User Friendly|||
+||Automatic|||
+||Light in weight|||
+||Portability|||
+
+ 
