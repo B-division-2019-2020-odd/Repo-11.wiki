@@ -10,10 +10,10 @@
 ## 1.Assign weightage for the stated objectives
 |Objectives|Weightage|
 |--|--|
-|User Friendly||
-|Automatic||
-|Light Weighted||
-|Portability||
+|User Friendly|9|
+|Automatic|8|
+|Light Weighted|7|
+|Portability|5|
 
 ## 2.PUGH chart
 |Objectives|Design Idea 1|Design Idea 2|Design Idea 3|Design Idea 4|
