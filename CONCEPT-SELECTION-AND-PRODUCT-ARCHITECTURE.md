@@ -32,18 +32,18 @@ The Best Concept selected is Design Idea.2
 
 |Design Idea No.|Objective|Score Given|Justification|
 |-|-|-|-|
-|1|User Friendly|||
-||Automatic|||
-||Light in weight|||
-||Portability|||
-|2|User Friendly|||
-||Automatic|||
-||Light in weight|||
-||Portability|||
-|3|User Friendly|||
-||Automatic|||
-||Light in weight|||
-||Portability|||
+|1|User Friendly|+9|It is easy to use as it is operated through buttons on which it displays on LCD display|
+||Automatic|+8|The only work is to put coin and select the product, the machine will automatically dispense the product|
+||Light in weight|-7|The materials used to build the machine are heavy|
+||Portability|0|As it is heavy so it is difficult to move it from one place to another|
+|2|User Friendly|+9|It is operated through buttons which is displayed on LCD display. It has a wide view of all products|
+||Automatic|+8|The only work is to put coin and select the product, the machine will automatically dispense the product through spiral mechanism|
+||Light in weight|+7|The materials used to build the machine are light weighted |
+||Portability|0|As it is light-weighted it is easy to move but the machine is large in size so there will be some difficulty in moving the machine|
+|3|User Friendly|0|It doesn't have LCD display|
+||Automatic|-8|It has a code selection |
+||Light in weight|-7| The materials used to build the machine are heavy|
+||Portability|0|As it is heavy so it is difficult to move it from one place to another|
 |4|User Friendly|datum|datum|
 ||Automatic|datum|datum|
 ||Light in weight|datum|datum|
