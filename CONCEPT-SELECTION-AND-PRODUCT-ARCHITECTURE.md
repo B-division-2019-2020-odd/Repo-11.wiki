@@ -18,13 +18,13 @@
 ## 2.PUGH chart
 |Objectives|Design Idea 1|Design Idea 2|Design Idea 3|Design Idea 4|
 |--|--|--|--|--|
-|User Friendly|||||
-|Automatic|||||
-|Light Weighted|||||
-|Portability|||||
-|+Score|||||
-|-Score|||||
-|Total|||||
+|User Friendly|+|+||Datum|
+|Automatic|+|+||Datum|
+|Light Weighted|-|+|-|Datum|
+|Portability|0|0|0|Datum|
+|+Score||||0|
+|-Score||||0|
+|Total||||0|
 
 The Best Concept selected is Design Idea  .
 
