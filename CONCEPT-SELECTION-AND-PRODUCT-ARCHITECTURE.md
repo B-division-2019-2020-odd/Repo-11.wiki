@@ -49,4 +49,10 @@ The Best Concept selected is Design Idea  .
 ||Light in weight|||
 ||Portability|||
 
+## Clustering of Sub-Functions and Functions into Sub-system in Glass Box/Function Tree
+
+![](https://github.com/B-division-2019-2020-odd/Repo-11/blob/master/Glass%20box.png?raw=true)
+
+
+
  
