@@ -18,15 +18,15 @@
 ## 2.PUGH chart
 |Objectives|Design Idea 1|Design Idea 2|Design Idea 3|Design Idea 4|
 |--|--|--|--|--|
-|User Friendly|+|+||Datum|
-|Automatic|+|+||Datum|
+|User Friendly|+|+|0|Datum|
+|Automatic|+|+|-|Datum|
 |Light Weighted|-|+|-|Datum|
 |Portability|0|0|0|Datum|
-|+Score||||0|
-|-Score||||0|
-|Total||||0|
+|+Score|17|24|0|0|
+|-Score|7|0|17|0|
+|Total|10|24|-17|0|
 
-The Best Concept selected is Design Idea  .
+The Best Concept selected is Design Idea.2
 
 ## 3.Justifications
 
@@ -44,10 +44,10 @@ The Best Concept selected is Design Idea  .
 ||Automatic|||
 ||Light in weight|||
 ||Portability|||
-|4|User Friendly|||
-||Automatic|||
-||Light in weight|||
-||Portability|||
+|4|User Friendly|datum|datum|
+||Automatic|datum|datum|
+||Light in weight|datum|datum|
+||Portability|datum|datum|
 
 ## Clustering of Sub-Functions and Functions into Sub-system in Glass Box/Function Tree
 
