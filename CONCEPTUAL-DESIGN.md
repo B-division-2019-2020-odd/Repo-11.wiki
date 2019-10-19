@@ -16,11 +16,10 @@ Design a user friendly vending machine from light weighted components, for groce
 
 ## List of Functions
 
-1. Entering of product code
-2. Display Unit
-3. Payment of amount 
-4. Dispense the product
-5. Storage
+1. Display Unit
+2. Payment of amount 
+3. Dispense the product
+4. Storage
 
 ## Function Tree
 
