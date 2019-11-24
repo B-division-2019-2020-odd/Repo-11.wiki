@@ -1,5 +1,6 @@
 ## 3-D Model of Sub-System
 ### User Input
+![](https://github.com/B-division-2019-2020-odd/Repo-11/blob/master/Screenshot%20(39).png)
 
 ### Storage Unit
 ![](https://github.com/B-division-2019-2020-odd/Repo-11/blob/master/Screenshot%20(41).png)
