@@ -23,9 +23,10 @@
 
 ## Flow Chart of Sub System
 ### User Input
+
 ![](https://github.com/B-division-2019-2020-odd/Repo-11/blob/master/Untitled%20Diagram.jpg?raw=true)
 
-### Storage Unit
+![](https://github.com/B-division-2019-2020-odd/Repo-11/blob/master/Untitled%20Diagram-3.jpg?raw=true)
 
 ### Dispense Unit
 
