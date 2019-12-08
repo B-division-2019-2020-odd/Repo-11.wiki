@@ -17,6 +17,8 @@
 ## Electronic Circuit Diagram
 ### User Input
 
+![](https://github.com/B-division-2019-2020-odd/Repo-11/blob/master/Display%20circuit.png?raw=true)
+
 ### Storage Unit
 
 ### Dispense Unit
