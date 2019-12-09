@@ -28,16 +28,23 @@ void setup() {
 
 void loop() {
   lcd.print("WELCOME");
+  
   lcd.clear();
+  
   delay(3000);
+  
   lcd.print("INSERT A COUPON");
+  
   lcd.clear();
+  
   delay(3000);
 
   lcd.clear();
   
   lcd.setCursor(2,1);
+  
   lcd.print("THANK YOU");
+  
   delay(3000);
 
   lcd.clear();
