@@ -7,6 +7,8 @@
 
 ### Dispense Unit
 
+![](https://github.com/B-division-2019-2020-odd/Repo-11/blob/master/Screenshot%20(50).png?raw=true)
+
 ## Bill of Materials(BOM) of Systems
 ### 1.User Input
 
