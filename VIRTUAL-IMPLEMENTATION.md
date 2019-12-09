@@ -10,6 +10,8 @@
 ## Bill of Materials(BOM) of Systems
 ### 1.User Input
 
+|Sl No|Name
+
 ### Storage Unit
 
 ### Dispense Unit
