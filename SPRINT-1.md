@@ -51,3 +51,11 @@ void loop() {
 
 }
 
+## Built Sub system image:
+
+## Sprint 1: Testing Phase
+### Functionality Test Report:
+|Functions|Planned input|Test procedure|Expected Output|Pass\Fail|
+|--|--|--|--|--|
+|Color sensor|Color sensor detects red ,green and blue color when the respective color coupon is inserted|Using liquidcrystal.h|Display "WELCOME" for 3 seconds, "Insert coupon" for 3 seconds and "THANK YOU" for 3 seconds|Pass|
+
