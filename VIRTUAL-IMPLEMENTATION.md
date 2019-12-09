@@ -44,6 +44,8 @@
 
 ## Electronic circuit Diagram
 
+![](https://github.com/B-division-2019-2020-odd/Repo-11/blob/master/Screenshot%20(48).png?raw=true)
+
 ## Flow Chart
 
 ![](https://github.com/B-division-2019-2020-odd/Repo-11/blob/master/Final%20Integration.jpg?raw=true)
