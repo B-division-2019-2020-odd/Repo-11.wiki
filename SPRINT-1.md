@@ -1,10 +1,10 @@
 ## Building Phase
 
-## Sub system name:
+# Sub system name:
 
  User Input
 
-## Fabrication Plan:
+# Fabrication Plan:
 
 Acrylic Sheet for display.
 
@@ -12,11 +12,11 @@ Color sensor for scanning color of coupons.
 
 LCD display.
 
-## Interaction aspect details:
+# Interaction aspect details:
 
 After inserting the coupons the color of the coupon is scanned by color sensor and the output of the color sensor is sent aurdino board which turns on the respective motor of conveyer belt and thus the desired product is dispensed.
 
-## Program:
+# Program:
 
 #include<LiquidCrystal.h>
 
@@ -27,7 +27,11 @@ void setup() {
 }
 
 void loop() {
+  lcd.print("WELCOME");
+  lcd.clear();
+  delay(3000);
   lcd.print("INSERT A COUPON");
+  lcd.clear();
   delay(3000);
 
   lcd.clear();
