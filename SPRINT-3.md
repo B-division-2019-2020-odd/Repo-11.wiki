@@ -117,3 +117,7 @@ void color()
   //count OUT, pGreen, GREEN  
   green = pulseIn(out, digitalRead(out) == HIGH ? LOW : HIGH);  
 }
+
+### Built sub system image
+
+![](https://github.com/B-division-2019-2020-odd/Repo-11/blob/master/Screenshot%20(55).png?raw=true)
