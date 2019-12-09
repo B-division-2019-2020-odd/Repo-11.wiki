@@ -10,11 +10,29 @@
 ## Bill of Materials(BOM) of Systems
 ### 1.User Input
 
-|Sl No|Name
+|Sl No|Component Name|Quantity|Dimensions|Cost|
+|-|-|-|-|-|
+|1|Color Sensor|1|5cm x 5cm|Rs 360|
+|2|LCD Display|1|16x2|Rs 160|
+|3|Wires|30|15cm|Rs 120|
+|4|Potentiometer|1|-|Rs 25|
 
 ### Storage Unit
 
+|Sl No|Component Name|Quantity|Dimensions|Cost|
+|-|-|-|-|-|
+|1|Foam Sheet|1|2m x 2m|-|
+|2|Acrylic Sheet|1|60cm x 60cm|-|
+
 ### Dispense Unit
+
+|Sl No|Component Name|Quantity|Dimensions|Cost|
+|-|-|-|-|-|
+|1|DC Motors|3|30rpm|Rs 525|
+|2|Relay Module|3|2 chambered|Rs 336|
+|3|Wires|30|20cm|Rs 120|
+|4|BandAGE cloth|1|1m|Rs 135|
+
 
 ## Electronic Circuit Diagram
 ### User Input
@@ -41,6 +59,19 @@
 
 
 ## Bill of Materials(BOM)
+
+|Sl No|Component Name|Quantity|Dimensions|Cost|
+|-|-|-|-|-|
+|1|Color Sensor|1|5cm x 5cm|Rs 360|
+|2|LCD Display|1|16x2|Rs 160|
+|3|Wires|30|15cm|Rs 120|
+|4|Potentiometer|1|-|Rs 25|
+|5|Foam Sheet|1|2m x 2m|-|
+|6|Acrylic Sheet|1|60cm x 60cm|-|
+|7|DC Motors|3|30rpm|Rs 525|
+|8|Relay Module|3|2 chambered|Rs 336|
+|9|Wires|30|20cm|Rs 120|
+|10|BandAGE cloth|1|1m|Rs 135|
 
 ## Electronic circuit Diagram
 
