@@ -59,3 +59,6 @@ void loop() {
 |--|--|--|--|--|
 |Color sensor|Color sensor detects red ,green and blue color when the respective color coupon is inserted|Using liquidcrystal.h|Display "WELCOME" for 3 seconds, "Insert coupon" for 3 seconds and "THANK YOU" for 3 seconds|Pass|
 
+### Integration test results:
+To build this system the foam sheet is cut into exact dimensions and the LCD display is fit into the sheet and color sensor is attached to the backside of the space made for inserting coupon.
+
