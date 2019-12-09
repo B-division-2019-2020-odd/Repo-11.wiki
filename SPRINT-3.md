@@ -10,6 +10,8 @@ Acrylic Sheet, Nylon Rod, and Bandage Cloth for making Conveyer Belt.
 
 ### Interaction Aspect Details
 
+When a coupon of any color(particularly RED, GREEN, BLUE) is inserted into the machine, the color sensor scans the colour of the coupon and gives the signals to the Arduino, then Ardunio makes the particular DC Motor to run for 1.8 seconds and makes the particular conveyer belt to push the desired product.
+ 
 ### Program
 
 const int s0 = 8;  
