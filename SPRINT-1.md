@@ -29,7 +29,7 @@ void setup()
     
 }
 
-// Main logic of your circuit. It defines the interaction between the components you selected. After setup, it runs over and over again, in an eternal loop.
+
 void loop() 
 {
     
@@ -48,7 +48,7 @@ void loop()
     }
     else if(menuOption == '2')
     {
-    // Disclaimer: The TCS230 Color RGB Sensor is in testing and/or doesn't have code, therefore it may be buggy. Please be kind and report any bugs you may find.
+   
     }
     
     if (millis() - time0 > timeout)
