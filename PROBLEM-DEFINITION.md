@@ -20,7 +20,7 @@
 |10|Duration of preparation of the machine?|6 months|C|
 |11|How does the machine give output?|By Dispensing the products|F|
 |12|How does it cooperate|Its User Friendly|O|	
-|13|What is mode of payment?|Scanning and validating coins through coin validator|F|
+|13|What is mode of payment?|Scanning and validating tokens through color sensor|F|
 
 (O-Objectives, C-Constraints, F-Functions) 
 
