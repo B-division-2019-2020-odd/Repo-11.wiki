@@ -7,7 +7,9 @@
 ## Fabrication Plan:
 
 Acrylic Sheet for display.
+
 Color sensor for scanning color of coupons.
+
 LCD display.
 
 ## Interaction aspect details:
