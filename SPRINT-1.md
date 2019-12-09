@@ -53,7 +53,7 @@ void loop() {
 
 ## Built Sub system image:
 
-## Sprint 1: Testing Phase
+### Sprint 1: Testing Phase
 ### Functionality Test Report:
 |Functions|Planned input|Test procedure|Expected Output|Pass\Fail|
 |--|--|--|--|--|
