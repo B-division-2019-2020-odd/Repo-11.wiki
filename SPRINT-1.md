@@ -53,6 +53,8 @@ void loop() {
 
 ### Built Sub system image:
 
+![](https://github.com/B-division-2019-2020-odd/Repo-11/blob/master/Screenshot%20(54).png?raw=true)
+
 ### Sprint 1: Testing Phase
 ### Functionality Test Report:
 |Functions|Planned input|Test procedure|Expected Output|Pass\Fail|
